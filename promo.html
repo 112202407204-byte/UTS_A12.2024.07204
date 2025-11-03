@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Promo — BIG ALI EXPRESS</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+ <script src="atutr1.js"></script>
+  <style>
+    .promo-header {
+      text-align: center;
+      background: linear-gradient(90deg, var(--accent), var(--accent-light));
+      color: #fff;
+      padding: 70px 20px;
+      border-bottom: 4px solid rgba(0,0,0,0.1);
+    }
+    .promo-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+    .promo-header p {
+      font-size: 18px;
+      color: #fff6f6;
+    }
+    .promo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .promo-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    .promo-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 5px 18px rgba(0,0,0,0.25);
+    }
+    .promo-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .promo-card h4 {
+      color: var(--accent-light);
+      margin-top: 12px;
+      font-weight: 600;
+    }
+    .promo-card p {
+      color: var(--muted);
+      padding: 0 10px 10px;
+    }
+    .promo-card button {
+      margin-bottom: 15px;
+      background: var(--accent-light);
+      border: none;
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .promo-card button:hover {
+      background: var(--accent);
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="container">
+    <div class="brand">
+      <img src="Gambar/logo-removebg-preview.png" alt="BIG ALI EXPRESS Logo">
+      <div class="title">BIG ALI EXPRESS</div>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="promo.html" class="active">Promo</a>
+      <div class="dropdown">
+        <a href="#">Info ▼</a>
+        <div class="dropdown-content">
+          <a href="about.html">About Us</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+      </div>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="search">
+      <input id="searchInput" placeholder="Cari sesuatu di situs ini...">
+      <button id="searchBtn">🔍</button>
+    </div>
+    <button class="theme-btn">☀️ Light Mode</button>
+  </div>
+</header>
+
+<section class="promo-header">
+  <h1>🎉 Promo Spesial BIG ALI EXPRESS 🎉</h1>
+  <p>Nikmati berbagai menu favorit dengan harga hemat setiap minggunya!</p>
+</section>
+
+<section>
+  <div class="promo-grid">
+    <div class="promo-card">
+      <img src="Gambar/bbq.jpg"Promo Rice BBQ">
+      <h4>Rice Box Chicken BBQ — Diskon 20%</h4>
+      <p>Menu favorit dengan cita rasa smoky BBQ, hemat hingga Rp4.000!</p>
+      <button>Beli Sekarang</button>
+    </div>
+    <div class="promo-card">
+      <img src="Gambar/keji.jpg"Promo French Toast Cheese">
+      <h4>French Toast Rich Cheese — Beli 2 Gratis 1</h4>
+      <p>Manis, gurih, dan lembut! Cocok untuk sarapan spesialmu 🍞</p>
+      <button>Lihat Detail</button>
+    </div>
+    <div class="promo-card">
+      <img src="Gambar/bolog.jpg" alt="Promo Pasta">
+      <h4>Spaghetti Bolognese — Hemat 15%</h4>
+      <p>Spaghetti klasik dengan saus daging premium dan keju melimpah 🍝</p>
+      <button>Beli Sekarang</button>
+    </div>
+    <div class="promo-card">
+      <img src="Gambar/gril bqq.jpg"Promo Chicken Grill">
+      <h4>Chicken Grill Big Ali — Free Ice Tea</h4>
+      <p>Dapatkan 1 minuman gratis untuk setiap pembelian Chicken Grill.</p>
+      <button>Beli Sekarang</button>
+    </div>
+  </div>
+</section>
+
+<footer>© 2025 BIG ALI EXPRESS — Semua Hak Dilindungi</footer>
+<footer>Abdullah Shuraim A12.2024.07204
+    <span id="clock"></span>
+</footer>
+  
+
+</body>
+</html>

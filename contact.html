@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — BIG ALI EXPRESS</title>
+  <link rel="stylesheet" href="style.css">
+     <script type="text/JavaScript"src="js/atur1.js"></script>
+  <script src="atutr1.js"></script>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="brand"><img src="Gambar/logo-removebg-preview.png" alt="BIG ALI EXPRESS"><div class="title">BIG ALI EXPRESS</div></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <div class="dropdown"><a href="#">Info ▼</a>
+        <div class="dropdown-content"><a href="about.html">About Us</a><a href="faq.html">FAQ</a></div>
+      </div>
+      <a href="contact.html" class="active">Contact</a> 
+      <a href="promo.html">Promo</a>
+
+    </nav>
+    <div class="header-tools">
+      <div class="search"><input id="searchInput" placeholder="Cari sesuatu di situs ini..."><button id="searchBtn">🔍</button></div>
+      <button class="theme-btn">🌙 Dark Mode</button>
+    </div>
+  </div>
+</header>
+
+<section class="section-inner contact">
+  <h2 style="text-align:center;color:var(--accent)">Hubungi Kami</h2>
+  <p style="text-align:center;color:var(--muted);max-width:700px;margin:auto">Punya pertanyaan atau ingin memesan? Isi formulir atau hubungi WhatsApp kami.</p>
+
+  <form id="contactForm" style="max-width:600px;margin:22px auto;display:flex;flex-direction:column;gap:12px">
+    <input type="text" placeholder="Nama" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+    <button class="cta" type="submit">Kirim Pesan</button>
+  </form>
+</section>
+
+<footer>© 2025 BIG ALI EXPRESS — Semua Hak Dilindungi</footer>
+<footer> Abdullah Shuraim A12.2024.07204
+     <span id="clock"></span>
+</footer>
+ 
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', e=>{
+  e.preventDefault();
+  alert('Terima kasih! Pesan Anda sudah terkirim.');
+  e.target.reset();
+});
+</script>
+
+
+</body>
+</html>
